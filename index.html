@@ -2,7 +2,6 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<script>if (new URLSearchParams(location.search).has("edit")) location.replace("editor.html")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Paralax: A Multi-Agent System for Legal Reasoning</title>
 <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
@@ -235,16 +234,16 @@ footer{margin-top:7rem;padding-bottom:1.75rem;color:var(--fg4);font-family:var(-
 
 <main id="top">
   <div class="post-heading">
-    <h1 class="post-title"><span class="t-name">Paralax:</span> A Multi&#8209;Agent System for Legal&nbsp;Reasoning</h1>
-    <p class="post-sub"><b>Para</b>llel <b>L</b>egal <b>A</b>gentic e<b>X</b>planations</p>
+    <h1 class="post-title" data-edit="intro-post-title1"><span class="t-name">Paralax:</span> A Multi&#8209;Agent System for Legal&nbsp;Reasoning</h1>
+    <p class="post-sub" data-edit="intro-post-sub1"><b>Para</b>llel <b>L</b>egal <b>A</b>gentic e<b>X</b>planations</p>
     <div class="publish-metadata">
-      <span class="author"><span class="nw"><a href="https://abehou.github.io/" target="_blank" rel="noopener">Abe Hou</a><sup>1,2</sup></span><span class="nw"><a href="https://jackyk02.github.io/" target="_blank" rel="noopener">Jacky Kwok</a><sup>2</sup></span><span class="nw"><a href="https://zlucia.github.io/" target="_blank" rel="noopener">Lucia Zheng</a><sup>1</sup></span><span class="nw"><a href="https://www.linkedin.com/in/xinggao1001/" target="_blank" rel="noopener">Angel Gao</a><sup>3</sup></span><span class="nw"><a href="https://law.stanford.edu/daniel-e-ho/" target="_blank" rel="noopener">Daniel E. Ho</a><sup>1</sup></span></span><span class="affil"><span class="nw"><sup>1</sup>Stanford RegLab</span><span class="affil-sep">·</span><span class="nw"><sup>2</sup>Stanford AI Lab</span><span class="affil-sep">·</span><span class="nw"><sup>3</sup>UC Berkeley</span></span><span class="meta-row"><span>December 14, 2026</span><span class="affil-sep">·</span><a href="#citation">Cite</a></span>
+      <span class="author"><span class="nw"><a href="https://abehou.github.io/" target="_blank" rel="noopener" data-edit="metadata-a1">Abe Hou</a><sup>1,2</sup></span><span class="nw"><a href="https://jackyk02.github.io/" target="_blank" rel="noopener" data-edit="metadata-a2">Jacky Kwok</a><sup>2</sup></span><span class="nw"><a href="https://zlucia.github.io/" target="_blank" rel="noopener" data-edit="metadata-a3">Lucia Zheng</a><sup>1</sup></span><span class="nw"><a href="https://www.linkedin.com/in/xinggao1001/" target="_blank" rel="noopener" data-edit="metadata-a4">Angel Gao</a><sup>3</sup></span><span class="nw"><a href="https://law.stanford.edu/daniel-e-ho/" target="_blank" rel="noopener" data-edit="metadata-a5">Daniel E. Ho</a><sup>1</sup></span></span><span class="affil"><span class="nw"><sup>1</sup><span data-edit="metadata-span1">Stanford RegLab</span></span><span class="affil-sep">·</span><span class="nw"><sup>2</sup><span data-edit="metadata-span2">Stanford AI Lab</span></span><span class="affil-sep">·</span><span class="nw"><sup>3</sup><span data-edit="metadata-span3">UC Berkeley</span></span></span><span class="meta-row"><span data-edit="metadata-span4">December 14, 2026</span><span class="affil-sep">·</span><a href="#citation" data-edit="metadata-a6">Cite</a></span>
     </div>
   </div>
 
   <figure class="post-cover" id="fig-framework">
     <img class="fig-img" src="img/framework.png" alt="The Paralax framework. Inputs: a custom legal dataset described by a unified config.json schema with BM25 indexing if needed, and a model backend (an HF-compatible open-weight model or an API). A coding agent explores the corpus and plans. Domain-specific reviewer agents apply statutory perspectives such as textualism, purposivism and pragmatism. Their outputs feed legal retrieval and reasoning, then a central evaluation harness: unified evaluation for verifiable QA and retrieval (precision and recall), and a separate rubric interface for benchmarks such as Harvey LAB." width="3200" height="1180">
-    <p class="post-cover-caption"><span class="cap-title">Figure 1. The Paralax framework</span><span class="cap-sep" aria-hidden="true">·</span>Reviewer agents that read the law the way different schools of statutory interpretation do</p>
+    <p class="post-cover-caption" data-edit="intro-post-cover-caption1"><span class="cap-title">Figure 1. The Paralax framework</span><span class="cap-sep" aria-hidden="true">·</span>Reviewer agents that read the law the way different schools of statutory interpretation do</p>
   </figure>
 
   <div class="post-content-shell">
@@ -252,55 +251,55 @@ footer{margin-top:7rem;padding-bottom:1.75rem;color:var(--fg4);font-family:var(-
 
     <article class="content" id="article">
       <span id="introduction"></span>
-      <p class="lede">We introduce Paralax (<b>Para</b>llel <b>L</b>egal <b>A</b>gentic e<b>X</b>planations), a multi-agent framework and harness that draws on diverse statutory interpretation approaches to detect and prioritize legal conflicts.</p>
-      <p>We built Paralax because of two observations:</p>
+      <p class="lede" data-edit="intro-lede1">We introduce Paralax (<b>Para</b>llel <b>L</b>egal <b>A</b>gentic e<b>X</b>planations), a multi-agent framework and harness that draws on diverse statutory interpretation approaches to detect and prioritize legal conflicts.</p>
+      <p data-edit="intro-p1">We built Paralax because of two observations:</p>
       <ul class="claims">
-        <li>There is no multi-agent system for legal reasoning that draws its diversity from different approaches to statutory interpretation.</li>
-        <li>Legal AI practitioners often need to benchmark AI models on their own legal datasets, which means rebuilding the same pipeline of indexing, retrieval and reasoning each time. A shared framework could let them plug in a custom dataset and benchmark it the same way as any other.</li>
+        <li data-edit="intro-li1">There is no multi-agent system for legal reasoning that draws its diversity from different approaches to statutory interpretation.</li>
+        <li data-edit="intro-li2">Legal AI practitioners often need to benchmark AI models on their own legal datasets, which means rebuilding the same pipeline of indexing, retrieval and reasoning each time. A shared framework could let them plug in a custom dataset and benchmark it the same way as any other.</li>
       </ul>
 
-      <p>The harness is built on <a href="https://github.com/SWE-agent/mini-swe-agent" target="_blank" rel="noopener">mini-swe-agent</a>, and legal AI researchers can use it to benchmark AI models on their own legal datasets. Paralax performs robustly across statutory and practical legal settings. It achieves high all-pass and all-pass@3 rates on <b>Harvey LAB</b>, and strong accuracy and recall on <b>HousingQA</b>, <b>LaborBench</b> and <b>CASA</b>. With <a href="https://github.com/llm-as-a-verifier/llm-as-a-verifier" target="_blank" rel="noopener">verifiers</a>, Paralax further improves the all-pass rate by up to 8% on Harvey LAB.</p>
-      <p>Through a partnership with the California Department of Housing and Community Development (HCD), we also show its practical value in finding conflicts between state and local laws that constrain housing supply. In a sample of candidates that HCD's original review had not flagged, HCD staff confirmed <b>46%</b> as genuine conflicts.</p>
+      <p data-edit="intro-p2">The harness is built on <a href="https://github.com/SWE-agent/mini-swe-agent" target="_blank" rel="noopener">mini-swe-agent</a>, and legal AI researchers can use it to benchmark AI models on their own legal datasets. Paralax performs robustly across statutory and practical legal settings. It achieves high all-pass and all-pass@3 rates on <b>Harvey LAB</b>, and strong accuracy and recall on <b>HousingQA</b>, <b>LaborBench</b> and <b>CASA</b>. With <a href="https://github.com/llm-as-a-verifier/llm-as-a-verifier" target="_blank" rel="noopener">verifiers</a>, Paralax further improves the all-pass rate by up to 8% on Harvey LAB.</p>
+      <p data-edit="intro-p3">Through a partnership with the California Department of Housing and Community Development (HCD), we also show its practical value in finding conflicts between state and local laws that constrain housing supply. In a sample of candidates that HCD's original review had not flagged, HCD staff confirmed <b>46%</b> as genuine conflicts.</p>
 
       <div class="stats" aria-label="Key results">
-        <a class="stat" href="#harvey-lab"><b>31%</b><span>Harvey LAB all-pass rate with Paralax and verification scaling</span><small>Harvey LAB</small></a>
-        <a class="stat" href="#llm-as-a-verifier"><b>+8%</b><span>All-pass gain from verification, Gemini 3.8 Flash</span><small>LLM-as-a-Verifier</small></a>
-        <a class="stat" href="#qa-benchmarks"><b>91.0%</b><span>Accuracy on LaborBench, up from 69.8%</span><small>QA benchmarks</small></a>
-        <a class="stat" href="#human-re-review"><b>46%</b><span>Of sampled candidates confirmed by HCD as missed conflicts</span><small>Policy impact</small></a>
+        <a class="stat" href="#harvey-lab"><b data-edit="metadata-b1">31%</b><span data-edit="metadata-span5">Harvey LAB all-pass rate with Paralax and verification scaling</span><small data-edit="metadata-small1">Harvey LAB</small></a>
+        <a class="stat" href="#llm-as-a-verifier"><b data-edit="metadata-b2">+8%</b><span data-edit="metadata-span6">All-pass gain from verification, Gemini 3.8 Flash</span><small data-edit="metadata-small2">LLM-as-a-Verifier</small></a>
+        <a class="stat" href="#qa-benchmarks"><b data-edit="metadata-b3">91.0%</b><span data-edit="metadata-span7">Accuracy on LaborBench, up from 69.8%</span><small data-edit="metadata-small3">QA benchmarks</small></a>
+        <a class="stat" href="#human-re-review"><b data-edit="metadata-b4">46%</b><span data-edit="metadata-span8">Of sampled candidates confirmed by HCD as missed conflicts</span><small data-edit="metadata-small4">Policy impact</small></a>
       </div>
 
-      <h2 id="framework">The Paralax framework</h2>
-      <p><a href="#fig-framework">Figure 1</a> at the top of this post shows the Paralax framework end to end, from a custom dataset to unified evaluation. We first define a unified schema for datasets: a <code>config.json</code> that describes the basic attributes of the dataset. For a given dataset, the workflow <b>indexes</b> the corpus in BM25 if needed, then turns any HF-compatible open-weight model or API model into a coding agent.</p>
-      <p>The coding agent explores the domain corpus, plans and develops multi-agent personas based on diverse statutory interpretations, and performs multi-agent legal reasoning and retrieval to solve the tasks.</p>
-      <p>The framework has a unified evaluation interface for any verifiable legal dataset, such as QA and retrieval tasks with defined precision and recall metrics. For rubric-based legal benchmarks like Harvey LAB, a separate interface runs on the same harness and draws on the same statutory perspectives.</p>
+      <h2 id="framework" data-edit="framework-heading">The Paralax framework</h2>
+      <p data-edit="framework-p1"><a href="#fig-framework">Figure 1</a> at the top of this post shows the Paralax framework end to end, from a custom dataset to unified evaluation. We first define a unified schema for datasets: a <code>config.json</code> that describes the basic attributes of the dataset. For a given dataset, the workflow <b>indexes</b> the corpus in BM25 if needed, then turns any HF-compatible open-weight model or API model into a coding agent.</p>
+      <p data-edit="framework-p2">The coding agent explores the domain corpus, plans and develops multi-agent personas based on diverse statutory interpretations, and performs multi-agent legal reasoning and retrieval to solve the tasks.</p>
+      <p data-edit="framework-p3">The framework has a unified evaluation interface for any verifiable legal dataset, such as QA and retrieval tasks with defined precision and recall metrics. For rubric-based legal benchmarks like Harvey LAB, a separate interface runs on the same harness and draws on the same statutory perspectives.</p>
 
-      <h2 id="harvey-lab">Results on Harvey LAB</h2>
-      <p>To build Paralax for Harvey LAB, we used Codex to evolve the harness over multiple rounds, with a human in the loop to supervise and edit each round.</p>
+      <h2 id="harvey-lab" data-edit="harvey-lab-heading">Results on Harvey LAB</h2>
+      <p data-edit="harvey-lab-p1">To build Paralax for Harvey LAB, we used Codex to evolve the harness over multiple rounds, with a human in the loop to supervise and edit each round.</p>
       <span id="all-pass-rate"></span>
-      <p>We evaluate Paralax on <a href="https://github.com/harveyai/harvey-labs" target="_blank" rel="noopener">Harvey LAB</a> with three models and three rollouts per task. A rollout passes a task only if it meets every point of the task's rubric. Paralax's average all-pass rate is well above the results published by benchmark analysis groups for the same models. We also report <b>all-pass@3</b>, which counts a task as passed when at least one of the three rollouts passes every rubric check (35.0%, 40.0% and 42.0% for Gemini 3.8 Flash, GLM 5.3 and DeepSeek V4 Flash), and find that Paralax scales effectively with test-time compute.</p>
+      <p data-edit="harvey-lab-p2">We evaluate Paralax on <a href="https://github.com/harveyai/harvey-labs" target="_blank" rel="noopener">Harvey LAB</a> with three models and three rollouts per task. A rollout passes a task only if it meets every point of the task's rubric. Paralax's average all-pass rate is well above the results published by benchmark analysis groups for the same models. We also report <b>all-pass@3</b>, which counts a task as passed when at least one of the three rollouts passes every rubric check (35.0%, 40.0% and 42.0% for Gemini 3.8 Flash, GLM 5.3 and DeepSeek V4 Flash), and find that Paralax scales effectively with test-time compute.</p>
 
       <figure id="fig-all-pass" class="wide">
-        <div class="fig-title">All-pass rate on Harvey LAB</div>
-        <div class="fig-sub">Share of tasks where the submission meets every rubric check, by model</div>
+        <div class="fig-title" data-edit="harvey-lab-fig-title1">All-pass rate on Harvey LAB</div>
+        <div class="fig-sub" data-edit="harvey-lab-fig-sub1">Share of tasks where the submission meets every rubric check, by model</div>
         <div class="legend"><span><i class="s5"></i>Paralax + Verifier</span><span><i class="s1"></i>Paralax · average all-pass</span><span><i class="s3"></i>Vals · all-pass (archived v1)</span><span><i class="s4"></i>Artificial Analysis · all-pass</span></div>
         <div class="chart scroll" id="chart-all-pass"></div>
-        <figcaption>All-pass rate on Harvey LAB, three rollouts per task. Paralax + Verifier submits the one rollout per task that the verifier picks. <b>†</b> Artificial Analysis reports DeepSeek V4 Flash (Max) on Harvey LAB-AA v1.0; the other Artificial Analysis results use v1.1.</figcaption>
+        <figcaption data-edit="harvey-lab-figcaption1">All-pass rate on Harvey LAB, three rollouts per task. Paralax + Verifier submits the one rollout per task that the verifier picks. <b>†</b> Artificial Analysis reports DeepSeek V4 Flash (Max) on Harvey LAB-AA v1.0; the other Artificial Analysis results use v1.1.</figcaption>
       </figure>
 
-      <h3 id="llm-as-a-verifier">Scaling Verification Compute for Legal Agents</h3>
-      <p>With <a href="https://github.com/llm-as-a-verifier/llm-as-a-verifier" target="_blank" rel="noopener">LLM-as-a-Verifier</a>, we raise the all-pass rate without changing the agent: Paralax produces three rollouts per task, and the verifier picks one to submit. The all-pass rate rises by 8% for Gemini 3.8 Flash (21.00% to 29.0%), 4.67% for GLM 5.3 (25.33% to 30.0%) and 2.33% for DeepSeek V4 Flash (28.67% to 31.0%).</p>
+      <h3 id="llm-as-a-verifier" data-edit="llm-as-a-verifier-heading">Scaling Verification Compute for Legal Agents</h3>
+      <p data-edit="llm-as-a-verifier-p1">With <a href="https://github.com/llm-as-a-verifier/llm-as-a-verifier" target="_blank" rel="noopener">LLM-as-a-Verifier</a>, we raise the all-pass rate without changing the agent: Paralax produces three rollouts per task, and the verifier picks one to submit. The all-pass rate rises by 8% for Gemini 3.8 Flash (21.00% to 29.0%), 4.67% for GLM 5.3 (25.33% to 30.0%) and 2.33% for DeepSeek V4 Flash (28.67% to 31.0%).</p>
 
       <figure id="fig-verifier">
-        <div class="fig-title">All-pass rate with and without the verifier</div>
-        <div class="fig-sub">Harvey LAB, best of three rollouts</div>
+        <div class="fig-title" data-edit="llm-as-a-verifier-fig-title1">All-pass rate with and without the verifier</div>
+        <div class="fig-sub" data-edit="llm-as-a-verifier-fig-sub1">Harvey LAB, best of three rollouts</div>
         <div class="legend"><span><i class="dot-open"></i>Paralax</span><span><i class="dot-fill"></i>Paralax + Verifier</span><span><i class="tick"></i>All-pass@3 (ceiling)</span></div>
         <div class="chart scroll" id="chart-verifier"></div>
-        <figcaption>The verifier picks one of Paralax's three rollouts per task. The tick marks all-pass@3, the rate a perfect selector would reach.</figcaption>
+        <figcaption data-edit="llm-as-a-verifier-figcaption1">The verifier picks one of Paralax's three rollouts per task. The tick marks all-pass@3, the rate a perfect selector would reach.</figcaption>
       </figure>
 
-      <p><b>How does LLM-as-a-Verifier work?</b> Given a Harvey LAB task \(x\), a verifier model \(p_\theta\), a criterion \(c\), and two rollouts \(\tau_i\) and \(\tau_j\), we construct a pairwise scoring prompt and obtain the conditional distributions \(p_{\theta}(v \mid x,c,\tau_i)\) and \(p_{\theta}(v \mid x, c, \tau_j)\) by extracting the logprobs of the score tokens inside the <code class="score-tag">&lt;score_A&gt;</code> and <code class="score-tag">&lt;score_B&gt;</code> tags. The verifier is DeepSeek V4.1 Flash with high reasoning effort.</p>
-      <p>The verifier sees only what the agent was given and what it handed in. The task \(x\) is the assignment together with its source documents, about 60k tokens per task. Each rollout \(\tau\) is the final content of every file the agent left under <code>submission/</code>, rebuilt by replaying its successful write and edit tool calls, followed by a short account of the run. The verifier never sees the task's rubric or its grade. The prompt has this shape:</p>
-      <pre class="prompt-box">You will see a task description and two agent trajectories, then evaluate them on ONE specific criterion, stated at the end.
+      <p data-edit="llm-as-a-verifier-p2"><b>How does LLM-as-a-Verifier work?</b> Given a Harvey LAB task \(x\), a verifier model \(p_\theta\), a criterion \(c\), and two rollouts \(\tau_i\) and \(\tau_j\), we construct a pairwise scoring prompt and obtain the conditional distributions \(p_{\theta}(v \mid x,c,\tau_i)\) and \(p_{\theta}(v \mid x, c, \tau_j)\) by extracting the logprobs of the score tokens inside the <code class="score-tag">&lt;score_A&gt;</code> and <code class="score-tag">&lt;score_B&gt;</code> tags. The verifier is DeepSeek V4.1 Flash with high reasoning effort.</p>
+      <p data-edit="llm-as-a-verifier-p3">The verifier sees only what the agent was given and what it handed in. The task \(x\) is the assignment together with its source documents, about 60k tokens per task. Each rollout \(\tau\) is the final content of every file the agent left under <code>submission/</code>, rebuilt by replaying its successful write and edit tool calls, followed by a short account of the run. The verifier never sees the task's rubric or its grade. The prompt has this shape:</p>
+      <pre class="prompt-box" data-edit="llm-as-a-verifier-prompt-box1">You will see a task description and two agent trajectories, then evaluate them on ONE specific criterion, stated at the end.
 
 <b>Task:</b> <span class="ph">{assignment}</span> + TASK MATERIALS: <span class="ph">{source documents}</span>
 <b>Trajectory A:</b> <span class="ph">{final submission A}</span>   <b>Trajectory B:</b> <span class="ph">{final submission B}</span>
@@ -310,109 +309,109 @@ footer{margin-top:7rem;padding-bottom:1.75rem;color:var(--fg4);font-family:var(-
 
 &lt;score_A&gt; <span class="ph">LETTER_A_TO_T</span> &lt;/score_A&gt;
 &lt;score_B&gt; <span class="ph">LETTER_A_TO_T</span> &lt;/score_B&gt;</pre>
-      <p>We use three criteria, written from ordinary review practice for legal work product rather than from the benchmark's rubrics:</p>
+      <p data-edit="llm-as-a-verifier-p4">We use three criteria, written from ordinary review practice for legal work product rather than from the benchmark's rubrics:</p>
       <ul class="claims">
-        <li><b>Responsiveness:</b> every requested deliverable is present, in the right form, for the right reader.</li>
-        <li><b>Accuracy:</b> facts, figures and citations match the source documents, and conclusions follow from them.</li>
-        <li><b>Thoroughness:</b> the issues and risks a careful professional would spot are identified and actionable.</li>
+        <li data-edit="llm-as-a-verifier-li1"><b>Responsiveness:</b> every requested deliverable is present, in the right form, for the right reader.</li>
+        <li data-edit="llm-as-a-verifier-li2"><b>Accuracy:</b> facts, figures and citations match the source documents, and conclusions follow from them.</li>
+        <li data-edit="llm-as-a-verifier-li3"><b>Thoroughness:</b> the issues and risks a careful professional would spot are identified and actionable.</li>
       </ul>
-      <p>The criteria text was fixed before any rollout was scored with it, and every task was scored once. Rather than collapsing each distribution to a single discrete score, we approximate the reward of a rollout as:</p>
-      <div class="eq-box">\[ R(x, \tau) = \frac{1}{CK} \sum_{c=1}^{C} \sum_{k=1}^{K} \sum_{g=1}^{G} p_{\theta}(v_g \mid x, c, \tau)\,\phi(v_g) \]</div>
-      <p>where \(C\) is the number of evaluation criteria, \(K\) is the number of repeated verifications, \(G\) is the number of score tokens (granularity level), \(p_{\theta}(v_g \mid x, c, \tau)\) is the probability the verifier assigns to score token \(v_g\), and \(\phi(v_g)\) maps each score token to a scalar value.</p>
-      <p>To choose one of the three rollouts, we turn each comparison into a soft win with a Bradley–Terry model, \(p(\tau_i \succ \tau_j) = \sigma\big(R(x,\tau_i) - R(x,\tau_j)\big)\), and run a small pivot tournament. See <a href="https://github.com/llm-as-a-verifier/llm-as-a-verifier" target="_blank" rel="noopener">LLM-as-a-Verifier</a> for more details.</p>
+      <p data-edit="llm-as-a-verifier-p5">The criteria text was fixed before any rollout was scored with it, and every task was scored once. Rather than collapsing each distribution to a single discrete score, we approximate the reward of a rollout as:</p>
+      <div class="eq-box" data-edit="llm-as-a-verifier-eq-box1">\[ R(x, \tau) = \frac{1}{CK} \sum_{c=1}^{C} \sum_{k=1}^{K} \sum_{g=1}^{G} p_{\theta}(v_g \mid x, c, \tau)\,\phi(v_g) \]</div>
+      <p data-edit="llm-as-a-verifier-p6">where \(C\) is the number of evaluation criteria, \(K\) is the number of repeated verifications, \(G\) is the number of score tokens (granularity level), \(p_{\theta}(v_g \mid x, c, \tau)\) is the probability the verifier assigns to score token \(v_g\), and \(\phi(v_g)\) maps each score token to a scalar value.</p>
+      <p data-edit="llm-as-a-verifier-p7">To choose one of the three rollouts, we turn each comparison into a soft win with a Bradley–Terry model, \(p(\tau_i \succ \tau_j) = \sigma\big(R(x,\tau_i) - R(x,\tau_j)\big)\), and run a small pivot tournament. See <a href="https://github.com/llm-as-a-verifier/llm-as-a-verifier" target="_blank" rel="noopener">LLM-as-a-Verifier</a> for more details.</p>
       
 
-      <h2 id="qa-benchmarks">QA-style legal benchmarks</h2>
-      <p>For QA-style benchmarks, we evaluate the framework with gemini-3.6-flash in the 8-agent configuration across several legal benchmarks and compare it with existing baselines. Paralax yields robust results here as well.</p>
+      <h2 id="qa-benchmarks" data-edit="qa-benchmarks-heading">QA-style legal benchmarks</h2>
+      <p data-edit="qa-benchmarks-p1">For QA-style benchmarks, we evaluate the framework with gemini-3.6-flash in the 8-agent configuration across several legal benchmarks and compare it with existing baselines. Paralax yields robust results here as well.</p>
 
       <figure id="fig-qa" class="wide">
-        <div class="fig-title">QA-style legal benchmarks</div>
-        <div class="fig-sub">gemini-3.6-flash, 8-agent configuration</div>
+        <div class="fig-title" data-edit="qa-benchmarks-fig-title1">QA-style legal benchmarks</div>
+        <div class="fig-sub" data-edit="qa-benchmarks-fig-sub1">gemini-3.6-flash, 8-agent configuration</div>
         <div class="legend"><span><i class="s4"></i>Single reviewer</span><span><i class="s3"></i>Original best* / homogeneous (8 agents)</span><span><i class="s1"></i>Paralax</span></div>
         <div class="three-up">
           <div class="chart" id="chart-housingqa"></div>
           <div class="chart" id="chart-laborbench"></div>
           <div class="chart" id="chart-casa"></div>
         </div>
-        <figcaption>Accuracy on HousingQA and LaborBench, and recall on CASA. On CASA, the middle bar is eight agents that share a single perspective.</figcaption>
+        <figcaption data-edit="qa-benchmarks-figcaption1">Accuracy on HousingQA and LaborBench, and recall on CASA. On CASA, the middle bar is eight agents that share a single perspective.</figcaption>
       </figure>
 
-      <h2 id="policy-impact">Policy impact</h2>
-      <p>What does a legal conflict look like in practice? We worked with the California Department of Housing and Community Development (HCD), which reviews local ordinances for consistency with state law on accessory dwelling units (ADUs), such as backyard cottages and in-law units. For each case, Paralax compared a local provision with a related state provision and asked whether the local rule imposed a restriction that state law prohibited. Each of the eight agents reads the provisions from a different statutory perspective.</p>
+      <h2 id="policy-impact" data-edit="policy-impact-heading">Policy impact</h2>
+      <p data-edit="policy-impact-p1">What does a legal conflict look like in practice? We worked with the California Department of Housing and Community Development (HCD), which reviews local ordinances for consistency with state law on accessory dwelling units (ADUs), such as backyard cottages and in-law units. For each case, Paralax compared a local provision with a related state provision and asked whether the local rule imposed a restriction that state law prohibited. Each of the eight agents reads the provisions from a different statutory perspective.</p>
 
       <figure id="tbl-perspectives">
-        <div class="fig-title">Example statutory perspectives on HCD data</div>
-        <div class="fig-sub">How Paralax's eight reviewers examine California ADU law, generated and adapted by Paralax</div>
+        <div class="fig-title" data-edit="policy-impact-fig-title1">Example statutory perspectives on HCD data</div>
+        <div class="fig-sub" data-edit="policy-impact-fig-sub1">How Paralax's eight reviewers examine California ADU law, generated and adapted by Paralax</div>
         <div class="table-wrap"><table>
-          <thead><tr><th>Reviewer</th><th>Legal basis</th><th>Example review focus</th></tr></thead>
+          <thead><tr><th data-edit="policy-impact-th1">Reviewer</th><th data-edit="policy-impact-th2">Legal basis</th><th data-edit="policy-impact-th3">Example review focus</th></tr></thead>
           <tbody>
-            <tr><td class="persp">Textualism</td><td>Enacted wording and statutory context, including definitions, structure, and exceptions.</td><td>Compare local ADU restrictions with state wording, definitions, and express exceptions.</td></tr>
-            <tr><td class="persp">Purposivism</td><td>Housing and approval objectives supported by the statute's text and structure.</td><td>Compare permissible readings against those objectives while preserving express limits.</td></tr>
-            <tr><td class="persp">Intentionalism</td><td>Representative legislative records, including committee reports, debates, and amendments.</td><td>Clarify the treatment of a local ADU restriction using evidence of legislative intent.</td></tr>
-            <tr><td class="persp">Pragmatism</td><td>Documented effects on permitting, costs, delay, fairness, and administration.</td><td>Compare practical consequences among legally permissible interpretations.</td></tr>
-            <tr><td class="persp">Dynamic statutory interpretation</td><td>Documented legal, social, technological, or institutional change and statutory function.</td><td>Assess whether changed conditions support an updated reading within enacted statutory boundaries.</td></tr>
-            <tr><td class="persp">Generic legal reviewer</td><td>Governing law, exceptions, evidence, and counterarguments across interpretive methods.</td><td>Compare state and local provisions, test opposing readings, and report unresolved ambiguity.</td></tr>
-            <tr><td class="persp">Textual-scheme implementation</td><td>Statutory text, supported purpose, and practical effects, applied in that order.</td><td>Resolve open readings through supported ADU objectives, then compare remaining lawful options.</td></tr>
-            <tr><td class="persp">Historical-change and administration</td><td>Legislative history, documented change, and reliable administrative consequences.</td><td>Use history to clarify open text, then assess change and practical effects within enacted limits.</td></tr>
+            <tr><td class="persp" data-edit="policy-impact-persp1">Textualism</td><td data-edit="policy-impact-td1">Enacted wording and statutory context, including definitions, structure, and exceptions.</td><td data-edit="policy-impact-td2">Compare local ADU restrictions with state wording, definitions, and express exceptions.</td></tr>
+            <tr><td class="persp" data-edit="policy-impact-persp2">Purposivism</td><td data-edit="policy-impact-td3">Housing and approval objectives supported by the statute's text and structure.</td><td data-edit="policy-impact-td4">Compare permissible readings against those objectives while preserving express limits.</td></tr>
+            <tr><td class="persp" data-edit="policy-impact-persp3">Intentionalism</td><td data-edit="policy-impact-td5">Representative legislative records, including committee reports, debates, and amendments.</td><td data-edit="policy-impact-td6">Clarify the treatment of a local ADU restriction using evidence of legislative intent.</td></tr>
+            <tr><td class="persp" data-edit="policy-impact-persp4">Pragmatism</td><td data-edit="policy-impact-td7">Documented effects on permitting, costs, delay, fairness, and administration.</td><td data-edit="policy-impact-td8">Compare practical consequences among legally permissible interpretations.</td></tr>
+            <tr><td class="persp" data-edit="policy-impact-persp5">Dynamic statutory interpretation</td><td data-edit="policy-impact-td9">Documented legal, social, technological, or institutional change and statutory function.</td><td data-edit="policy-impact-td10">Assess whether changed conditions support an updated reading within enacted statutory boundaries.</td></tr>
+            <tr><td class="persp" data-edit="policy-impact-persp6">Generic legal reviewer</td><td data-edit="policy-impact-td11">Governing law, exceptions, evidence, and counterarguments across interpretive methods.</td><td data-edit="policy-impact-td12">Compare state and local provisions, test opposing readings, and report unresolved ambiguity.</td></tr>
+            <tr><td class="persp" data-edit="policy-impact-persp7">Textual-scheme implementation</td><td data-edit="policy-impact-td13">Statutory text, supported purpose, and practical effects, applied in that order.</td><td data-edit="policy-impact-td14">Resolve open readings through supported ADU objectives, then compare remaining lawful options.</td></tr>
+            <tr><td class="persp" data-edit="policy-impact-persp8">Historical-change and administration</td><td data-edit="policy-impact-td15">Legislative history, documented change, and reliable administrative consequences.</td><td data-edit="policy-impact-td16">Use history to clarify open text, then assess change and practical effects within enacted limits.</td></tr>
           </tbody>
         </table></div>
       </figure>
 
-      <h3 id="eastvale">An example from Eastvale</h3>
-      <p>One example comes from Eastvale:</p>
+      <h3 id="eastvale" data-edit="eastvale-heading">An example from Eastvale</h3>
+      <p data-edit="eastvale-p1">One example comes from Eastvale:</p>
       <div class="case">
         <div class="panels">
-          <div class="panel"><div class="tag">State provision</div>Cities may not require a passageway when an ADU is built.</div>
-          <div class="panel"><div class="tag">Eastvale ordinance</div>Applies that protection only to <i>detached</i> ADUs.</div>
+          <div class="panel"><div class="tag" data-edit="eastvale-tag1">State provision</div><span class="rule-text" data-edit="eastvale-rule-text1">Cities may not require a passageway when an ADU is built.</span></div>
+          <div class="panel"><div class="tag" data-edit="eastvale-tag2">Eastvale ordinance</div><span class="rule-text" data-edit="eastvale-rule-text2">Applies that protection only to <i>detached</i> ADUs.</span></div>
         </div>
-        <div class="verdict"><b>Paralax flagged</b> that the local rule left out attached units. HCD confirmed that the original review had missed this conflict.</div>
+        <div class="verdict" data-edit="eastvale-verdict1"><b>Paralax flagged</b> that the local rule left out attached units. HCD confirmed that the original review had missed this conflict.</div>
       </div>
 
-      <h3 id="human-re-review">Human re-review</h3>
-      <p>To see how often Paralax surfaced conflicts of this kind, we sampled 100 pairs that at least one agent flagged and that HCD's earlier review letters had not identified as conflicts. We took 20 pairs from each of five vote groups. Two HCD staff members independently reviewed both provisions and an excerpt from one agent's explanation, then judged whether the provisions conflicted. <b>Across their reviews, the average confirmation rate was 46%.</b></p>
-      <p>We then grouped the pairs by how many of the eight agents flagged them. Experts confirmed <b>60%</b> of candidates flagged by all eight agents and <b>55%</b> of those flagged by seven. Agreement between the experts, measured by Cohen's κ, is also generally higher in groups with more agent votes and reaches 0.55 in the eight-vote group: when the agents agree with each other more, so do the experts.</p>
+      <h3 id="human-re-review" data-edit="human-re-review-heading">Human re-review</h3>
+      <p data-edit="human-re-review-p1">To see how often Paralax surfaced conflicts of this kind, we sampled 100 pairs that at least one agent flagged and that HCD's earlier review letters had not identified as conflicts. We took 20 pairs from each of five vote groups. Two HCD staff members independently reviewed both provisions and an excerpt from one agent's explanation, then judged whether the provisions conflicted. <b>Across their reviews, the average confirmation rate was 46%.</b></p>
+      <p data-edit="human-re-review-p2">We then grouped the pairs by how many of the eight agents flagged them. Experts confirmed <b>60%</b> of candidates flagged by all eight agents and <b>55%</b> of those flagged by seven. Agreement between the experts, measured by Cohen's κ, is also generally higher in groups with more agent votes and reaches 0.55 in the eight-vote group: when the agents agree with each other more, so do the experts.</p>
 
       <figure id="fig-rereview" class="wide">
         <div class="two-up">
           <div>
-            <div class="fig-title">Expert confirmation</div>
-            <div class="fig-sub">Share of candidates confirmed as missed conflicts</div>
+            <div class="fig-title" data-edit="human-re-review-fig-title1">Expert confirmation</div>
+            <div class="fig-sub" data-edit="human-re-review-fig-sub1">Share of candidates confirmed as missed conflicts</div>
             <div class="chart" id="chart-confirm"></div>
           </div>
           <div>
-            <div class="fig-title">Expert agreement</div>
-            <div class="fig-sub">Inter-rater reliability (Cohen's κ)</div>
+            <div class="fig-title" data-edit="human-re-review-fig-title2">Expert agreement</div>
+            <div class="fig-sub" data-edit="human-re-review-fig-sub2">Inter-rater reliability (Cohen's κ)</div>
             <div class="chart" id="chart-kappa"></div>
           </div>
         </div>
-        <figcaption>Results of HCD's re-review of 100 candidate conflicts, 20 per group, grouped by the number of Paralax's eight agents that flagged each pair.</figcaption>
+        <figcaption data-edit="human-re-review-figcaption1">Results of HCD's re-review of 100 candidate conflicts, 20 per group, grouped by the number of Paralax's eight agents that flagged each pair.</figcaption>
       </figure>
 
-      <h3 id="policy-implication">What this means for agencies</h3>
-      <div class="callout"><p><b>Policy implication.</b> When review time at a public agency is limited, staff could start with candidates flagged by seven or eight agents. With more time, they could lower the cutoff to include conflicts that only a few interpretive perspectives surfaced, and prioritize those conflicts according to their own statutory perspectives.</p></div>
-      <p>For HCD, Paralax provides a way to direct limited review time toward local housing rules that warrant closer examination. Candidates flagged by seven or eight agents have higher average expert confirmation rates, giving staff a practical starting point for further review. With more capacity, HCD can lower the vote cutoff to investigate additional candidates, including conflicts surfaced by only a few statutory perspectives.</p>
-      <p>Each agent also explains the legal basis for its finding and the statutory perspective it applies. HCD can see whether a concern rests on the wording of a state provision, the statute's supported housing objectives, or documented consequences for permitting. Staff can then prioritize candidates according to both agent agreement and the reasoning most relevant to the agency's own approach to statutory interpretation. By connecting each potential conflict to specific provisions and an explicit legal argument, Paralax supports closer examination of local restrictions that may undermine state housing policy.</p>
-      <p>The broader implication extends to public agencies responsible for reviewing complex and overlapping laws. Paralax gives agencies two ways to organize that work: they can adjust the vote cutoff to match their review capacity, and use the agents' legal explanations to prioritize cases that align with their interpretive approaches and institutional responsibilities. This makes the grounds for prioritization transparent and gives experts a concrete starting point for assessing each case, while leaving the final legal judgment with them.</p>
+      <h3 id="policy-implication" data-edit="policy-implication-heading">What this means for agencies</h3>
+      <div class="callout"><p data-edit="policy-implication-p1"><b>Policy implication.</b> When review time at a public agency is limited, staff could start with candidates flagged by seven or eight agents. With more time, they could lower the cutoff to include conflicts that only a few interpretive perspectives surfaced, and prioritize those conflicts according to their own statutory perspectives.</p></div>
+      <p data-edit="policy-implication-p2">For HCD, Paralax provides a way to direct limited review time toward local housing rules that warrant closer examination. Candidates flagged by seven or eight agents have higher average expert confirmation rates, giving staff a practical starting point for further review. With more capacity, HCD can lower the vote cutoff to investigate additional candidates, including conflicts surfaced by only a few statutory perspectives.</p>
+      <p data-edit="policy-implication-p3">Each agent also explains the legal basis for its finding and the statutory perspective it applies. HCD can see whether a concern rests on the wording of a state provision, the statute's supported housing objectives, or documented consequences for permitting. Staff can then prioritize candidates according to both agent agreement and the reasoning most relevant to the agency's own approach to statutory interpretation. By connecting each potential conflict to specific provisions and an explicit legal argument, Paralax supports closer examination of local restrictions that may undermine state housing policy.</p>
+      <p data-edit="policy-implication-p4">The broader implication extends to public agencies responsible for reviewing complex and overlapping laws. Paralax gives agencies two ways to organize that work: they can adjust the vote cutoff to match their review capacity, and use the agents' legal explanations to prioritize cases that align with their interpretive approaches and institutional responsibilities. This makes the grounds for prioritization transparent and gives experts a concrete starting point for assessing each case, while leaving the final legal judgment with them.</p>
 
-      <h2 id="conclusion">Conclusion</h2>
-      <p>Paralax brings diverse statutory perspectives into a reusable framework for legal reasoning and evaluation. On Harvey LAB, it delivers strong results across models, with further gains from multiple rollouts and LLM-based verification. Its performance on HousingQA and LaborBench shows that the same framework supports a range of legal tasks. Our work with HCD demonstrates its practical value in surfacing overlooked conflicts and helping experts prioritize review.</p>
-      <p>These results point to three directions for future work:</p>
+      <h2 id="conclusion" data-edit="conclusion-heading">Conclusion</h2>
+      <p data-edit="conclusion-p1">Paralax brings diverse statutory perspectives into a reusable framework for legal reasoning and evaluation. On Harvey LAB, it delivers strong results across models, with further gains from multiple rollouts and LLM-based verification. Its performance on HousingQA and LaborBench shows that the same framework supports a range of legal tasks. Our work with HCD demonstrates its practical value in surfacing overlooked conflicts and helping experts prioritize review.</p>
+      <p data-edit="conclusion-p2">These results point to three directions for future work:</p>
       <ol>
-        <li><b>Scale reasoning and verification</b> by studying how reviewer diversity, additional rollouts, and verifier feedback improve performance relative to their computational cost.</li>
-        <li><b>Extend across legal domains</b> by adapting the harness to new datasets, jurisdictions, and tasks, with evaluation that captures both benchmark performance and expert judgments.</li>
-        <li><b>Develop agency workflows</b> that use agent agreement and the legal basis for each perspective to prioritize cases according to institutional responsibilities and review capacity.</li>
+        <li data-edit="conclusion-li1"><b>Scale reasoning and verification</b> by studying how reviewer diversity, additional rollouts, and verifier feedback improve performance relative to their computational cost.</li>
+        <li data-edit="conclusion-li2"><b>Extend across legal domains</b> by adapting the harness to new datasets, jurisdictions, and tasks, with evaluation that captures both benchmark performance and expert judgments.</li>
+        <li data-edit="conclusion-li3"><b>Develop agency workflows</b> that use agent agreement and the legal basis for each perspective to prioritize cases according to institutional responsibilities and review capacity.</li>
       </ol>
-      <p>We hope Paralax helps connect progress on legal benchmarks with the needs of practitioners, making advances in model performance useful in everyday legal and policy work.</p>
+      <p data-edit="conclusion-p3">We hope Paralax helps connect progress on legal benchmarks with the needs of practitioners, making advances in model performance useful in everyday legal and policy work.</p>
 
-      <h2 id="citation">Citation</h2>
-      <p>Please cite this work as:</p>
-      <div class="cite" id="cite"><button class="copy" type="button" onclick="copyCite(this)">Copy</button>@misc{hou2026paralax,
+      <h2 id="citation" data-edit="citation-heading">Citation</h2>
+      <p data-edit="citation-p1">Please cite this work as:</p>
+      <div class="cite" id="cite"><button class="copy" type="button" onclick="copyCite(this)">Copy</button><span data-edit="bibtex">@misc{hou2026paralax,
   author = {Hou, Abe and Kwok, Jacky and Zheng, Lucia and Gao, Angel and Ho, Daniel E.},
   title  = {Paralax: A Multi-Agent System for Legal Reasoning},
   year   = {2026},
   month  = {Dec},
   url    = {https://paralax-agent.github.io}
-}</div>
+}</span></div>
 
       <div class="paginator"><a href="#top" onclick="scrollTo({top:0});return false">back to top</a></div>
     </article>
@@ -428,9 +427,8 @@ footer{margin-top:7rem;padding-bottom:1.75rem;color:var(--fg4);font-family:var(-
 <div class="tip" id="tip"></div>
 <div class="progress" id="progress" aria-hidden="true"></div>
 
-<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
-<script>document.addEventListener('DOMContentLoaded',()=>{if(window.renderMathInElement)renderMathInElement(document.getElementById('article'),{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})});</script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"></script>
 <script>
 /* ---------- Charts: plain SVG, coloured by CSS classes so they follow the theme ---------- */
 const NS='http://www.w3.org/2000/svg';
@@ -544,7 +542,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 (function(){const wide=document.querySelectorAll('figure.wide');if(!wide.length||!('IntersectionObserver' in window))return;const on=new Set();const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?on.add(e.target):on.delete(e.target));document.body.classList.toggle('toc-hide',on.size>0)},{rootMargin:'-15% 0px -15% 0px'});wide.forEach(f=>io.observe(f))})();
 (function(){const ul=document.querySelector('#toc ul');let cur=null;
 const items=[{id:'introduction',text:'Introduction',tag:'H2'},...[...document.querySelectorAll('#article h2, #article h3')].map(h=>({id:h.id,text:h.textContent,tag:h.tagName}))];
-items.forEach(h=>{const li=document.createElement('li');li.innerHTML=`<a href="#${h.id}">${h.text}</a>`;
+items.forEach(h=>{const li=document.createElement('li');const link=document.createElement('a');link.href='#'+h.id;link.textContent=h.text;li.append(link);
   if(h.tag==='H2'||!cur){ul.appendChild(li);cur=li}else{let sub=cur.querySelector('ul');if(!sub){sub=document.createElement('ul');cur.appendChild(sub)}sub.appendChild(li)}});
 const links=[...document.querySelectorAll('#toc a')],heads=links.map(a=>document.getElementById(a.hash.slice(1)));
 function onScroll(){let i=0;heads.forEach((h,k)=>{if(h.getBoundingClientRect().top<120)i=k});links.forEach((a,k)=>a.classList.toggle('active',k===i))}
@@ -560,6 +558,16 @@ function upd(){const r=art.getBoundingClientRect();const total=r.height-innerHei
 addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()})();
 document.getElementById('themeBtn').onclick=()=>{const r=document.documentElement;
 const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=dark?'light':'dark'};
+</script>
+<script>
+function renderArticleMath(){
+  window.renderMathInElement?.(document.getElementById('article'),{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})
+}
+if (window === window.top && new URLSearchParams(location.search).has('edit')) {
+  import('./editor.js?v=2').catch(() => alert('Could not load the article editor. Please reload the page.'))
+} else {
+  renderArticleMath()
+}
 </script>
 </body>
 </html>
